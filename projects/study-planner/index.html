@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eef5ff">
+  <meta name="description" content="A calm, simple planner for study tasks, subjects, and due dates.">
+  <title>Studyspace — Student Study Planner</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-theme="light">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Studyspace home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M7 3.75h7.5L19 8.25v11A1.75 1.75 0 0 1 17.25 21h-10A1.75 1.75 0 0 1 5.5 19.25v-13A2.5 2.5 0 0 1 8 3.75Z"/><path d="M14 4v4.5h4.5M8.5 13h7M8.5 16.5h5"/></svg>
+        </span>
+        <span>study<span class="brand-accent">space</span></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="save-status" id="saveStatus"><span class="save-dot"></span><span id="saveMessage">Saved on this device</span></span>
+        <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <svg class="theme-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+        <a class="back-link" href="../../#projects"><span aria-hidden="true">←</span> Portfolio</a>
+      </div>
+    </header>
+
+    <main id="top" class="app-main">
+      <section class="welcome" aria-labelledby="pageTitle">
+        <div class="welcome-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR STUDY SPACE</p>
+          <h1 id="pageTitle">Make room for <span>focused work.</span></h1>
+          <p class="welcome-description">Keep coursework and deadlines in one calm place. Pick a next step, then take it one task at a time.</p>
+        </div>
+        <aside class="today-card" aria-label="Today's date">
+          <span class="today-label">TODAY</span>
+          <time id="todayDate"></time>
+          <span class="today-note">A little progress still counts.</span>
+        </aside>
+      </section>
+
+      <section class="overview" aria-label="Study overview">
+        <article class="stat-card">
+          <span class="stat-icon icon-open" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 5h11M8 12h11M8 19h11M4 5h.01M4 12h.01M4 19h.01"/></svg></span>
+          <span class="stat-label">Open tasks</span>
+          <strong id="openCount">0</strong>
+          <span class="stat-hint">Ready for your next step</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-icon icon-done" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4.5 4.5L19 7"/><circle cx="12" cy="12" r="9"/></svg></span>
+          <span class="stat-label">Completed</span>
+          <strong id="completedCount">0</strong>
+          <span class="stat-hint">Every finished task adds up</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-icon icon-soon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+          <span class="stat-label">Due in 7 days</span>
+          <strong id="dueSoonCount">0</strong>
+          <span class="stat-hint">Upcoming and not yet done</span>
+        </article>
+        <article class="progress-card">
+          <div class="progress-heading">
+            <div><span class="stat-label">YOUR PROGRESS</span><strong id="progressMessage">Start with one task</strong></div>
+            <span class="progress-value" id="progressValue">0%</span>
+          </div>
+          <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Tasks completed" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progressFill"></span></div>
+          <p class="progress-caption" id="progressCaption">Add a study task to see your progress here.</p>
+        </article>
+      </section>
+
+      <section class="planner-panel" aria-labelledby="plannerTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow panel-eyebrow">YOUR PLAN</p>
+            <h2 id="plannerTitle">Study tasks</h2>
+            <p class="panel-description">Write down what matters next. You can change or remove tasks anytime.</p>
+          </div>
+          <span class="local-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 4V2.5M16 4V2.5M4 9h16"/></svg> PRIVATE TO THIS BROWSER</span>
+        </div>
+
+        <form class="task-form" id="taskForm">
+          <div class="field-group field-title">
+            <label for="taskTitle">Task</label>
+            <input id="taskTitle" name="title" type="text" maxlength="100" placeholder="e.g. Review data structures" autocomplete="off" required>
+          </div>
+          <div class="field-group">
+            <label for="taskCourse">Subject <span class="optional-label">optional</span></label>
+            <input id="taskCourse" name="course" type="text" maxlength="40" placeholder="e.g. Programming">
+          </div>
+          <div class="field-group">
+            <label for="taskDue">Due date</label>
+            <input id="taskDue" name="dueDate" type="date" required>
+          </div>
+          <div class="field-group">
+            <label for="taskPriority">Priority</label>
+            <select id="taskPriority" name="priority">
+              <option value="normal">Normal</option>
+              <option value="high">High</option>
+              <option value="low">Low</option>
+            </select>
+          </div>
+          <button class="add-button" type="submit"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Add task</button>
+        </form>
+
+        <div class="list-toolbar">
+          <div class="filter-tabs" role="group" aria-label="Filter study tasks">
+            <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span id="allCount">0</span></button>
+            <button class="filter-button" type="button" data-filter="open" aria-pressed="false">Open <span id="openFilterCount">0</span></button>
+            <button class="filter-button" type="button" data-filter="done" aria-pressed="false">Done <span id="doneFilterCount">0</span></button>
+          </div>
+          <label class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+            <span class="sr-only">Search tasks</span>
+            <input id="searchInput" type="search" placeholder="Search tasks or subjects" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="task-list" id="taskList" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState">
+          <span class="empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 3.75h7l4.25 4.5v11A1.75 1.75 0 0 1 17.5 21h-11a1.75 1.75 0 0 1-1.75-1.75v-13A2.5 2.5 0 0 1 7.25 3.75Z"/><path d="M15 4v4.5h4M8.5 13h7M8.5 16.5h4"/></svg></span>
+          <h3 id="emptyTitle">Your plan starts here</h3>
+          <p id="emptyDescription">Add a study task above to give your next study session a clear focus.</p>
+        </div>
+      </section>
+
+      <footer class="app-footer">
+        <span><span class="footer-sparkle" aria-hidden="true">✦</span> Built for steady progress, not perfect days.</span>
+        <span>Your tasks stay in this browser using local storage.</span>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

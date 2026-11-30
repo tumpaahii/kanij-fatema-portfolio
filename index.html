@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website">
+  <title>Kanij Fatema | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="header">
+    <a class="logo" href="#home"><span class="logo-mark">✦</span> portfolio<span class="logo-dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><i
+        data-lucide="menu"></i></button>
+    <nav class="nav" id="nav">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#career-interests">Interests</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#education">Education</a>
+      <a class="nav-link" href="#languages">Languages</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button"
+  aria-label="Switch to light mode" aria-pressed="false">
+  <i data-lucide="sun"></i>
+</button>
+    <a class="header-cta" href="#contact">Let's talk <i data-lucide="arrow-up-right"></i></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</div>
+        <p class="hello">Hello, I’m</p>
+        <h1>Kanij <span class="gradient-text">Fatema.</span></h1>
+        <h2 class="role-line">I’m a <span id="typedRole">Computer Science Student</span><span class="cursor">|</span></h2>
+        <p class="hero-description">I’m a Computer Science &amp; Engineering student at Metropolitan University, Sylhet, exploring web development and software through coursework and hands-on projects.</p>
+        <div class="hero-meta">
+          <span><i data-lucide="graduation-cap"></i> Metropolitan University · Sylhet</span>
+          <span><i data-lucide="code-2"></i> Web development &amp; software</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <i data-lucide="arrow-up-right"></i></a>
+          <a class="button button-ghost" href="#about">About me <i data-lucide="user-round"></i></a>
+        </div>
+        <div class="social-row">
+          <a href="https://github.com/tumpaahii" target="_blank" rel="noreferrer" aria-label="GitHub"><svg class="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.3-3.76-1.3-.5-1.27-1.24-1.61-1.24-1.61-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.21 3.26.92.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.14a10.7 10.7 0 0 1 5.6 0c2.13-1.44 3.07-1.14 3.07-1.14.61 1.54.23 2.68.12 2.96.72.78 1.14 1.78 1.14 3 0 4.3-2.61 5.24-5.1 5.52.4.35.75 1.02.75 2.06v3.06c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg></a>
+          <a href="https://www.linkedin.com/in/kanij-fatema-34b325391/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg class="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.44-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM6.99 20.45H3.68V9h3.31v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0Z"/></svg></a>
+          <a href="mailto:kanijfatemamu24@gmail.com" aria-label="Email"><svg class="social-brand-icon social-mail-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-visual-backdrop" aria-hidden="true"></div>
+        <div class="hero-visual-mark" aria-hidden="true">01</div>
+        <div class="hero-visual-kicker" aria-hidden="true"><span>DESIGN</span><span>DEVELOP</span><span>LEARN</span></div>
+        <div class="photo-frame hero-photo-frame">
+          <img src="images/profile.jpg" alt="Kanij Fatema profile portrait"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+          <div class="photo-placeholder"><i data-lucide="user-round"></i><span>Add your photo</span></div>
+        </div>
+        <div class="hero-float-card hero-float-card-top">
+          <span class="hero-float-card-icon"><i data-lucide="graduation-cap"></i></span>
+          <span><small>CURRENTLY STUDYING</small><strong>Metropolitan University</strong></span>
+        </div>
+        <div class="hero-float-card hero-float-card-bottom">
+          <span class="hero-float-card-icon"><i data-lucide="code-2"></i></span>
+          <span><small>EXPLORING</small><strong>Web &amp; software</strong></span>
+        </div>
+        <div class="hero-glow"></div>
+      </div>
+      <a class="scroll-hint" href="#about"><span></span> Scroll to explore</a>
+    </section>
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <p class="section-kicker">ABOUT ME</p>
+        <h2>Curiosity meets <span class="gradient-text">technology.</span></h2>
+        <p class="section-subtitle">Computer Science &amp; Engineering student at Metropolitan University, Sylhet, learning through practical work.</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card about-profile glass-card reveal">
+          <div class="about-card-heading">
+            <span class="about-label"><span class="status-dot"></span> CSE STUDENT</span>
+            <span class="about-location"><i data-lucide="map-pin"></i> Studying in Sylhet</span>
+          </div>
+          <div class="card-icon"><i data-lucide="code-2"></i></div>
+          <h3>Hi, I’m Kanij Fatema.</h3>
+          <p>I’m studying Computer Science &amp; Engineering at Metropolitan University in Sylhet. I’m interested in web development, software, and how thoughtful design can make digital tools easier to use.</p>
+          <p>I’m building my foundation through coursework and hands-on practice, exploring HTML, CSS, JavaScript, Java, and Python. I enjoy turning new ideas into clear, practical experiences and keep looking for ways to learn and improve.</p>
+          <div class="about-actions">
+            <a class="button button-primary" href="#projects">Explore my work <i data-lucide="arrow-up-right"></i></a>
+            <a class="button button-ghost" href="#contact">Get in touch <i data-lucide="send"></i></a>
+          </div>
+        </article>
+        <aside class="about-facts glass-card reveal">
+          <div class="about-facts-heading">
+            <span class="about-facts-icon"><i data-lucide="sparkles"></i></span>
+            <div><p class="about-facts-kicker">AT A GLANCE</p><h3>A little more about me</h3></div>
+          </div>
+          <div class="about-fact">
+            <span class="about-fact-icon"><i data-lucide="graduation-cap"></i></span>
+            <div><span class="about-fact-label">Studying</span><strong>B.Sc. in Computer Science &amp; Engineering</strong></div>
+          </div>
+          <div class="about-fact">
+            <span class="about-fact-icon"><i data-lucide="building-2"></i></span>
+            <div><span class="about-fact-label">University</span><strong>Metropolitan University · Sylhet</strong></div>
+          </div>
+          <div class="about-fact">
+            <span class="about-fact-icon"><i data-lucide="layers-3"></i></span>
+            <div><span class="about-fact-label">Current interests</span><strong>Web development &amp; software</strong></div>
+          </div>
+          <div class="about-fact">
+            <span class="about-fact-icon"><i data-lucide="code-2"></i></span>
+            <div><span class="about-fact-label">Exploring</span><strong>HTML · CSS · JavaScript · Java · Python</strong></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <section class="section skills-section" id="skills">
+      <div class="section-heading reveal">
+        <p class="section-kicker">SKILLS IN PROGRESS</p>
+        <h2>My <span class="gradient-text">skills &amp; tools</span></h2>
+        <p class="section-subtitle">The skills and tools I’m using, learning, and growing with.</p>
+      </div>
+      <div class="skills-grid skill-categories">
+        <article class="skill-category glass-card reveal">
+          <div class="skill-category-header">
+            <span class="skill-category-icon"><i data-lucide="terminal"></i></span>
+            <div><p class="skill-category-kicker">01 / PROGRAMMING</p><h3>Programming languages</h3></div><span class="skill-category-count">01</span>
+          </div>
+          <p class="skill-category-description">Languages I use for coursework, practice, and problem solving.</p>
+          <div class="skill-chips">
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.simpleicons.org/c/A8B9CC" alt="" width="18" height="18" loading="lazy"></span><strong>C</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.simpleicons.org/cplusplus/00599C" alt="" width="18" height="18" loading="lazy"></span><strong>C++</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" width="18" height="18" loading="lazy"></span><strong>Python</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="" width="18" height="18" loading="lazy"></span><strong>Java</strong></span>
+            <span class="skill-chip skill-chip-javascript"><span class="skill-chip-logo"><img src="https://cdn.simpleicons.org/javascript/000000" alt="" width="18" height="18" loading="lazy"></span><strong>JavaScript</strong></span>
+          </div>
+          <div class="skill-category-footer"><span class="skill-status-dot"></span> Coursework &amp; practice</div>
+        </article>
+        <article class="skill-category glass-card reveal">
+          <div class="skill-category-header">
+            <span class="skill-category-icon"><i data-lucide="layout-template"></i></span>
+            <div><p class="skill-category-kicker">02 / WEB FOUNDATIONS</p><h3>Web foundations</h3></div>
+            <span class="skill-category-count">02</span>
+          </div>
+          <p class="skill-category-description">Core technologies I’m practicing as I work toward web development.</p>
+          <div class="skill-chips">
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="" width="18" height="18" loading="lazy"></span><strong>HTML5</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="" width="18" height="18" loading="lazy"></span><strong>CSS3</strong></span>
+          </div>
+          <div class="skill-category-footer"><span class="skill-status-dot"></span> Learning &amp; practicing</div>
+        </article>
+        <article class="skill-category glass-card reveal">
+          <div class="skill-category-header">
+            <span class="skill-category-icon"><i data-lucide="wrench"></i></span>
+            <div><p class="skill-category-kicker">03 / TOOLS &amp; PLATFORMS</p><h3>Tools &amp; platforms</h3></div><span class="skill-category-count">03</span>
+          </div>
+          <p class="skill-category-description">Tools I use while coding, managing, and previewing my work.</p>
+          <div class="skill-chips">
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.simpleicons.org/git/F05032" alt="" width="18" height="18" loading="lazy"></span><strong>Git</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.simpleicons.org/github/181717" alt="" width="18" height="18" loading="lazy"></span><strong>GitHub</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="" width="18" height="18" loading="lazy"></span><strong>VS Code</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.simpleicons.org/codeblocks/41AD48" alt="" width="18" height="18" loading="lazy"></span><strong>Code::Blocks</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="server"></i></span><strong>Live Server</strong></span>
+          </div>
+          <div class="skill-category-footer"><span class="skill-status-dot"></span> Part of my workflow</div>
+        </article>
+        <article class="skill-category glass-card reveal">
+          <div class="skill-category-header">
+            <span class="skill-category-icon"><i data-lucide="palette"></i></span>
+            <div><p class="skill-category-kicker">04 / DESIGN</p><h3>Design &amp; creative tools</h3></div><span class="skill-category-count">04</span>
+          </div>
+          <p class="skill-category-description">A creative tool I use to explore visual ideas and design.</p>
+          <div class="skill-chips">
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="" width="18" height="18" loading="lazy"></span><strong>Canva</strong></span>
+          </div>
+          <div class="skill-category-footer"><span class="skill-status-dot"></span> Creative practice</div>
+        </article>
+        <article class="skill-category glass-card reveal">
+          <div class="skill-category-header">
+            <span class="skill-category-icon"><i data-lucide="chart-no-axes-combined"></i></span>
+            <div><p class="skill-category-kicker">05 / BUSINESS &amp; IT</p><h3>Business &amp; IT foundations</h3></div><span class="skill-category-count">05</span>
+          </div>
+          <p class="skill-category-description">Tools I’m exploring for data, business operations, and IT-support pathways.</p>
+          <div class="skill-chips">
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="18" height="18" loading="lazy"></span><strong>MySQL</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic skill-mark-excel" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></span><strong>Excel</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo"><img src="https://cdn.simpleicons.org/googlesheets/34A853" alt="" width="18" height="18" loading="lazy"></span><strong>Google Sheets</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic skill-mark-powerbi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V12M10 20V5M16 20V9M22 20V2"/><path d="M2 20h21"/></svg></span><strong>Power BI</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic skill-mark-windows" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5.5 10.5 4v7H3zM12.5 3.6 21 2v9h-8.5zM3 13h7.5v7L3 18.5zM12.5 13H21v9l-8.5-1.6z"/></svg></span><strong>Windows basics</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="network"></i></span><strong>Networking basics</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="wrench"></i></span><strong>Troubleshooting</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic skill-mark-office" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg></span><strong>Microsoft 365</strong></span>
+          </div>
+          <div class="skill-category-footer"><span class="skill-status-dot"></span> Exploring these paths</div>
+        </article>
+        <article class="skill-category glass-card reveal">
+          <div class="skill-category-header">
+            <span class="skill-category-icon"><i data-lucide="messages-square"></i></span>
+            <div><p class="skill-category-kicker">06 / PERSONAL STRENGTHS</p><h3>Communication &amp; workplace skills</h3></div>
+            <span class="skill-category-count">06</span>
+          </div>
+          <p class="skill-category-description">People and organization skills I’m building through study, presentations, and group work.</p>
+          <div class="skill-chips">
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="message-circle"></i></span><strong>Communication</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="presentation"></i></span><strong>Presentation</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="users-round"></i></span><strong>Leadership</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="handshake"></i></span><strong>Teamwork</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="clock-3"></i></span><strong>Time management</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="list-checks"></i></span><strong>Planning &amp; organization</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="lightbulb"></i></span><strong>Problem-solving</strong></span>
+            <span class="skill-chip"><span class="skill-chip-logo skill-chip-generic"><i data-lucide="refresh-cw"></i></span><strong>Adaptability</strong></span>
+          </div>
+          <div class="skill-category-footer"><span class="skill-status-dot"></span> Developing through coursework &amp; projects</div>
+        </article>      </div>
+      <div class="skill-growth-banner glass-card reveal">
+        <span class="skill-growth-icon"><i data-lucide="trending-up"></i></span>
+        <div class="skill-growth-copy">
+          <p class="skill-category-kicker">THE NEXT CHAPTER</p>
+          <h3>Aspiring web developer</h3>
+          <p>I’m growing my skills one concept and project at a time.</p>
+        </div>
+        <a class="skill-growth-link" href="#projects">See my projects <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </section>
+    <section class="section career-interests-section" id="career-interests">
+      <div class="section-heading reveal">
+        <p class="section-kicker">CAREER INTERESTS</p>
+        <h2>Paths I’m <span class="gradient-text">exploring.</span></h2>
+        <p class="section-subtitle">I’m keeping an open mind as I build my foundation in computer science and technology.</p>
+      </div>
+      <div class="career-interest-grid">
+        <article class="career-interest-card glass-card reveal">
+          <div class="career-interest-heading">
+            <span class="career-interest-icon"><i data-lucide="code-2"></i></span>
+            <div><p class="career-interest-label">BUILDING</p><h3>Web &amp; software development</h3></div>
+          </div>
+          <p>I’m learning to create useful websites and software through coursework and hands-on practice.</p>
+          <div class="career-interest-tags"><span>Front-end foundations</span><span>Practical projects</span></div>
+        </article>
+        <article class="career-interest-card glass-card reveal">
+          <div class="career-interest-heading">
+            <span class="career-interest-icon"><i data-lucide="life-buoy"></i></span>
+            <div><p class="career-interest-label">HELPING</p><h3>IT support &amp; systems</h3></div>
+          </div>
+          <p>I’m interested in troubleshooting everyday technology issues and helping people use their devices and software.</p>
+          <div class="career-interest-tags"><span>Windows basics</span><span>Networking basics</span></div>
+        </article>
+        <article class="career-interest-card glass-card reveal">
+          <div class="career-interest-heading">
+            <span class="career-interest-icon"><i data-lucide="chart-no-axes-combined"></i></span>
+            <div><p class="career-interest-label">EXPLORING</p><h3>Data &amp; business technology</h3></div>
+          </div>
+          <p>I’m exploring how spreadsheets, databases, and reporting tools help organize information and support business work.</p>
+          <div class="career-interest-tags"><span>Excel &amp; Sheets</span><span>MySQL &amp; Power BI</span></div>
+        </article>
+      </div>
+      <p class="career-interest-note"><span class="project-note-dot"></span> These are areas I’m exploring while I continue my CSE studies.</p>
+    </section>
+    <section class="section" id="projects">
+      <div class="section-heading reveal">
+        <p class="section-kicker">PROJECTS IN PRACTICE</p>
+        <h2>My <span class="gradient-text">projects</span></h2>
+        <p class="section-subtitle">Five practical tools built as I learn front-end development.</p>
+      </div>
+      <div class="projects-grid projects-grid-showcase">
+        <article class="project-card featured-project-card glass-card reveal">
+          <div class="project-art study-project-art" aria-hidden="true">
+            <div class="study-mockup">
+              <div class="study-mockup-top">
+                <span class="study-mockup-brand"><span>✦</span> studyspace</span>
+                <span class="study-mockup-day">YOUR STUDY SPACE</span>
+              </div>
+              <div class="study-mockup-title">Make room for focused work.</div>
+              <div class="study-mockup-stats">
+                <div><span>OPEN TASKS</span><strong>0</strong></div>
+                <div><span>COMPLETED</span><strong>0</strong></div>
+                <div><span>PROGRESS</span><strong>0%</strong></div>
+              </div>
+              <div class="study-mockup-empty"><span class="study-mockup-check"></span><span>Your plan starts here</span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">HTML · CSS · JAVASCRIPT</div>
+            <h3>Student Study Planner</h3>
+            <p>A responsive planner for coursework and deadlines. Add tasks, set priorities, filter your list, and keep everything saved in your browser.</p>
+            <div class="project-feature-list" aria-label="Project features">
+              <span class="project-feature">Task tracking</span>
+              <span class="project-feature">Search &amp; filters</span>
+              <span class="project-feature">Browser storage</span>
+            </div>
+            <a class="text-link" href="projects/study-planner/">Open the planner <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+        <article class="project-card featured-project-card glass-card reveal">
+          <div class="project-art cgpa-project-art" aria-hidden="true">
+            <div class="cgpa-mockup">
+              <div class="cgpa-mockup-top"><span class="cgpa-mockup-brand">pointwise</span><span>MU · 4.00 SCALE</span></div>
+              <div class="cgpa-mockup-label">ESTIMATED CGPA</div>
+              <div class="cgpa-mockup-result">— <small>/ 4.00</small></div>
+              <div class="cgpa-mockup-track"><span></span></div>
+              <div class="cgpa-mockup-grades"><div><span>GRADE</span><span>POINTS / CREDIT</span></div><div><strong>A+</strong><strong>4.00</strong></div><div><strong>B</strong><strong>3.00</strong></div></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">HTML · CSS · JAVASCRIPT</div>
+            <h3>MU CGPA Calculator</h3>
+            <p>Estimate your CGPA with Metropolitan University’s published grade scale. Add course credits and grades to see a clear, weighted result.</p>
+            <div class="project-feature-list" aria-label="Project features">
+              <span class="project-feature">MU grade scale</span>
+              <span class="project-feature">Credit weighted</span>
+              <span class="project-feature">No data saved</span>
+            </div>
+            <a class="text-link" href="projects/cgpa-calculator/">Calculate CGPA <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+        <article class="project-card featured-project-card poysha-project-card glass-card reveal">
+          <div class="project-art poysha-project-art" aria-hidden="true">
+            <div class="poysha-preview">
+              <div class="poysha-preview-top"><span><b>p</b> poysha</span><span>SAMPLE MONTH · BDT</span></div>
+              <div class="poysha-preview-main"><small>LEFT TO USE</small><strong>৳ 5,750</strong><span>of ৳ 10,000 monthly cap</span></div>
+              <div class="poysha-preview-bars"><i></i><i></i><i></i><i></i><i></i><i></i><span>Food&nbsp;&nbsp; Transport&nbsp;&nbsp; Study</span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">HTML · CSS · JAVASCRIPT</div>
+            <h3>Poysha — Student Budget Journal</h3>
+            <p>A BDT budget journal for setting monthly limits, logging everyday spending, and checking your pace. Your entries stay in your browser.</p>
+            <div class="project-feature-list" aria-label="Project features">
+              <span class="project-feature">Monthly envelopes</span>
+              <span class="project-feature">Spending insights</span>
+              <span class="project-feature">CSV export</span>
+            </div>
+            <a class="text-link" href="projects/poysha/">Open Poysha <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+        <article class="project-card featured-project-card cadence-project-card glass-card reveal">
+          <div class="project-art cadence-project-art" aria-hidden="true">
+            <div class="cadence-preview">
+              <div class="cadence-preview-top"><span><b>c.</b> cadence</span><span>EXAMPLE DRAFT</span></div>
+              <div class="cadence-preview-time"><div><small>YOUR TARGET</small><strong>03:00</strong></div><span class="cadence-preview-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+              <div class="cadence-preview-stats"><span><b>128</b> WORDS</span><span><b>4</b> POSSIBLE FILLERS</span><span><b>00:00</b> REHEARSAL</span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">HTML · CSS · JAVASCRIPT</div>
+            <h3>Cadence — Presentation Practice Studio</h3>
+            <p>Shape a class presentation, estimate its speaking time, notice possible filler phrases, and rehearse toward a target. Your draft stays in your browser.</p>
+            <div class="project-feature-list" aria-label="Project features">
+              <span class="project-feature">Speech timing</span>
+              <span class="project-feature">Filler scan</span>
+              <span class="project-feature">Manual rehearsal timer</span>
+            </div>
+            <a class="text-link" href="projects/cadence/">Open the practice room <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+        <article class="project-card featured-project-card survey-project-card glass-card reveal">
+          <div class="project-art survey-project-art" aria-hidden="true">
+            <div class="survey-preview">
+              <div class="survey-preview-top"><span><b>CP</b> campus<span>pulse</span></span><small>STUDENT CHECK-IN</small></div>
+              <div class="survey-preview-question">What would help<br><strong>you thrive?</strong></div>
+              <div class="survey-preview-choices"><span>Steady</span><span>Finding my rhythm</span></div>
+              <div class="survey-preview-footer"><i></i> 03 MIN <span>YOUR VOICE COUNTS</span></div>
+            </div>
+            <span class="survey-preview-stamp">LISTEN<br>BETTER</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">HTML · CSS · JAVASCRIPT</div>
+            <h3>Campus Pulse — Student Check-In</h3>
+            <p>A bright, responsive survey about study routines and campus life. It includes accessible form controls, live completion progress, and an on-screen thank-you without sending or storing responses.</p>
+            <div class="project-feature-list" aria-label="Project features">
+              <span class="project-feature">Live progress</span>
+              <span class="project-feature">Form validation</span>
+              <span class="project-feature">Local-only demo</span>
+            </div>
+            <a class="text-link" href="projects/campus-pulse/">Open Campus Pulse <i data-lucide="arrow-up-right"></i></a>
+          </div>
+        </article>
+      </div>
+      <p class="project-learning-note"><span class="project-note-dot"></span> Hands-on learning projects as I build my front-end foundation.</p>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading reveal">
+        <p class="section-kicker">MY JOURNEY</p>
+        <h2><span class="gradient-text">Education</span></h2>
+        <p class="section-subtitle">The learning path that shapes my future.</p>
+      </div>
+      <div class="timeline education-timeline reveal">
+        <div class="timeline-item education-item"><span class="timeline-dot"></span>
+          <div class="timeline-date">CURRENTLY STUDYING</div>
+          <div class="timeline-card education-card glass-card">
+            <div class="education-details">
+              <span class="education-tag">B.Sc. in CSE</span>
+              <h3>Bachelor of Science in Computer Science &amp; Engineering</h3>
+              <p class="muted">Metropolitan University, Sylhet</p>
+              <div class="education-focus">
+                <p class="education-focus-label">COURSEWORK &amp; STUDY AREAS</p>
+                <div class="education-focus-tags">
+                  <span>Programming &amp; algorithms</span>
+                  <span>Software engineering</span>
+                  <span>Core computer science</span>
+                </div>
+              </div>
+            </div>
+            <div class="education-score" aria-label="Current CGPA 3.50 out of 4.00">
+              <span class="education-score-icon"><i data-lucide="award"></i></span>
+              <strong>3.50 / 4.00</strong>
+              <span class="education-score-label">Current CGPA</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item education-item"><span class="timeline-dot"></span>
+          <div class="timeline-date">COMPLETED</div>
+          <div class="timeline-card education-card glass-card">
+            <div class="education-details">
+              <span class="education-tag">HSC</span>
+              <h3>Higher Secondary Certificate (HSC)</h3>
+              <p class="muted">Scholarshome Majortila College, Sylhet</p>
+            </div>
+            <div class="education-score" aria-label="HSC GPA 4.67 out of 5.00">
+              <span class="education-score-icon"><i data-lucide="award"></i></span>
+              <strong>4.67 / 5.00</strong>
+              <span class="education-score-label">HSC GPA</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item education-item"><span class="timeline-dot"></span>
+          <div class="timeline-date">COMPLETED</div>
+          <div class="timeline-card education-card glass-card">
+            <div class="education-details">
+              <span class="education-tag">SSC</span>
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p class="muted">Jalalabad Cantonment Board High School, Sylhet</p>
+            </div>
+            <div class="education-score" aria-label="SSC GPA 4.33 out of 5.00">
+              <span class="education-score-icon"><i data-lucide="award"></i></span>
+              <strong>4.33 / 5.00</strong>
+              <span class="education-score-label">SSC GPA</span>
+            </div>
+          </div>
+        </div>
+                <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-date">27 FEBRUARY 2025</div>
+
+          <div class="timeline-card glass-card">
+            <h3>Hult Prize OnCampus Program</h3>
+            <p class="muted">Organizing Committee Member</p>
+            <p>
+              Participated as an Organizing Committee Member in the
+              2024–2025 OnCampus Program at Metropolitan University.
+            </p>
+
+            <img
+              src="images/Hult-prize-certificate.png.jpg"
+              alt="Hult Prize Certificate of Kanij Fatema"
+              style="width: 100%; max-width: 520px; height: auto; border-radius: 12px; margin-top: 15px;"
+            >
+          </div>
+        </div>
+          <div class="timeline-item">
+          <span class="timeline-dot"></span>
+          <div class="timeline-date">WORKSHOP PARTICIPATION</div>
+
+          <div class="timeline-card glass-card">
+            <h3>How to Make a CV Good to Great!</h3>
+            <p class="muted">Certificate of Participation</p>
+            <p>
+              Successfully participated in the workshop organized by the
+              Department of Business Administration, Metropolitan University, Sylhet.
+            </p>
+
+            <img
+              src="images/CV-workshop-certificate.png.png"
+              alt="CV Workshop Certificate of Kanij Fatema"
+              style="width: 100%; max-width: 520px; height: auto; border-radius: 12px; margin-top: 15px;"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+       <section class="section certificates-section" >
+
+      <div class="section-heading reveal">
+        <p class="section-kicker">MY ACHIEVEMENTS</p>
+        <h2><span class="gradient-text">Certificates & Achievements</span></h2>
+        <p class="section-subtitle">
+          My learning journey, achievements, and experiences.
+        </p>
+      </div>
+
+      <div class="certificate-grid reveal">
+
+        <div class="certificate-card glass-card">
+          <h3>Hult Prize OnCampus Program</h3>
+          <p class="muted">Organizing Committee Member · 27 February 2025</p>
+          <img
+            class="certificate-image"
+            src="images/Hult-prize-certificate.png.jpg"
+            alt="Hult Prize Certificate"
+          >
+          <a class="text-link" href="images/Hult-prize-certificate.png.jpg" target="_blank" rel="noopener noreferrer">
+            View certificate <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+        <div class="certificate-card glass-card">
+          <h3>How to Make a CV Good to Great!</h3>
+          <p class="muted">Certificate of Participation</p>
+          <img
+            class="certificate-image"
+            src="images/CV-workshop-certificate.png.png"
+            alt="CV Workshop Certificate"
+          >
+          <a class="text-link" href="images/CV-workshop-certificate.png.png" target="_blank" rel="noopener noreferrer">
+            View certificate <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+        <div class="certificate-card glass-card">
+          <h3>Digital Marketing Certification</h3>
+          <p class="muted">HubSpot Academy · Issued November 25, 2026 · Valid through December 24, 2028</p>
+          <img
+            class="certificate-image"
+            src="images/hubspot-digital-marketing-certificate.png"
+            alt="HubSpot Academy Digital Marketing Certificate for Kanij Fatema"
+          >
+          <a class="text-link" href="images/hubspot-digital-marketing-certificate.png" target="_blank" rel="noopener noreferrer">
+            View certificate <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+    <section class="section languages-section" id="languages">
+      <div class="section-heading reveal">
+        <p class="section-kicker">LANGUAGES</p>
+        <h2>How I <span class="gradient-text">communicate.</span></h2>
+        <p class="section-subtitle">I know Bangla and English, and I can speak conversational Hindi.</p>
+      </div>
+      <div class="language-panel glass-card reveal" aria-label="Languages I know">
+        <div class="language-item">
+          <span class="language-mark" lang="bn" aria-hidden="true">বাং</span>
+          <span class="language-name">Bangla</span>
+        </div>
+        <div class="language-item">
+          <span class="language-mark" aria-hidden="true">EN</span>
+          <span class="language-name">English</span>
+        </div>
+        <div class="language-item">
+          <span class="language-mark" lang="hi" aria-hidden="true">हि</span>
+          <span class="language-copy"><span class="language-name">Hindi</span><small>Conversational</small></span>
+        </div>
+      </div>
+    </section>
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel glass-card reveal">
+        <div class="contact-copy">
+          <p class="section-kicker">LET'S CONNECT</p>
+          <h2>Have a project in <span class="gradient-text">mind?</span></h2>
+          <p>I'm always happy to connect, learn, and discuss opportunities. Send me a message!</p>
+
+          <a class="button button-primary"
+           href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kanijfatemamu24@gmail.com"
+          target="_blank" rel="noopener noreferrer">
+          Say hello <i data-lucide="arrow-up-right"></i>
+         </a> 
+        </div>
+        <div class="contact-details">
+          <a href="mailto:kanijfatemamu24@gmail.com" aria-label="Email Kanij Fatema">
+            <i data-lucide="mail"></i><span><small>Email me</small>kanijfatemamu24@gmail.com</span>
+          </a>
+          <a href="https://github.com/tumpaahii" target="_blank" rel="noreferrer" aria-label="GitHub profile">
+            <svg class="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.3-3.76-1.3-.5-1.27-1.24-1.61-1.24-1.61-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.15 1.71 1.15 1 1.7 2.62 1.21 3.26.92.1-.72.39-1.21.71-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.11-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.14a10.7 10.7 0 0 1 5.6 0c2.13-1.44 3.07-1.14 3.07-1.14.61 1.54.23 2.68.12 2.96.72.78 1.14 1.78 1.14 3 0 4.3-2.61 5.24-5.1 5.52.4.35.75 1.02.75 2.06v3.06c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+            <span><small>GitHub</small>github.com/tumpaahii</span>
+          </a>
+          <a href="https://www.linkedin.com/in/kanij-fatema-34b325391/" target="_blank" rel="noreferrer" aria-label="LinkedIn profile">
+            <svg class="social-brand-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.44-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM6.99 20.45H3.68V9h3.31v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0Z"/></svg>
+            <span><small>LinkedIn</small>Connect with me</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><a class="logo" href="#home"><span class="logo-mark">✦</span> portfolio<span
+        class="logo-dot">.</span></a>
+    <p>Designed & built with care · <span id="year"></span></p><a href="#home" class="back-top">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
+
+
+
+
+

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141a2f">
+  <meta name="description" content="Cadence helps students shape a presentation script and rehearse at their own pace.">
+  <title>Cadence — Presentation Practice Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="studio-shell" id="top">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Cadence home"><span class="brand-mark" aria-hidden="true">c.</span><span><strong>cadence</strong><small>THE PRACTICE ROOM</small></span></a>
+      <div class="topbar-right"><span class="local-badge"><i></i> PRIVATE DRAFT</span><button id="themeToggle" class="theme-button" type="button" aria-label="Switch to light mode" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg></button></div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>01</span> YOUR VOICE, YOUR PACE</p>
+          <h1 id="heroTitle">Find your pace.<br><em>Own the room.</em></h1>
+          <p class="hero-description">Shape a class presentation, check its timing, and rehearse with a little more confidence.</p>
+          <div class="hero-note"><span class="note-star" aria-hidden="true">✳</span> Practice makes the words feel like yours.</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-large"></div><div class="orbit orbit-small"></div>
+          <div class="hero-time-card"><span class="hero-card-label">THE ROOM IS YOURS</span><div class="hero-card-time">03<span>:</span>00</div><div class="waveform"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="hero-card-footer">A few minutes to find your rhythm.</span></div>
+          <span class="hero-art-sticker">TAKE<br>YOUR TIME</span>
+        </div>
+      </section>
+
+      <div class="studio-grid">
+        <section class="panel draft-panel" aria-labelledby="draftTitle">
+          <div class="panel-heading">
+            <div><p class="panel-kicker">01 / THE WORDS</p><h2 id="draftTitle">Your draft</h2></div>
+            <span class="panel-index">A</span>
+          </div>
+          <p class="panel-intro">Paste a script or start with a few rough lines. It doesn’t need to be perfect yet.</p>
+          <label class="visually-hidden" for="draftEditor">Presentation script</label>
+          <textarea id="draftEditor" maxlength="12000" spellcheck="true" placeholder="Good morning everyone. Today, I’d like to share an idea that changed how I think about…"></textarea>
+          <div class="draft-tools"><span id="draftStatus" class="draft-status">Saved in this browser</span><div><button class="subtle-button" id="sampleButton" type="button">Load a sample</button><button class="subtle-button clear-button" id="clearButton" type="button">Clear draft</button></div></div>
+
+          <div class="stats-grid" aria-label="Draft insights">
+            <article class="stat-card"><span>WORDS</span><strong id="wordCount">0</strong><small>in your draft</small></article>
+            <article class="stat-card stat-time"><span>ESTIMATED TIME</span><strong id="estimatedTime">0:00</strong><small>at your chosen pace</small></article>
+            <article class="stat-card stat-filler"><span>POSSIBLE FILLERS</span><strong id="fillerTotal">0</strong><small>in the written draft</small></article>
+          </div>
+          <div class="filler-panel"><div class="filler-heading"><span class="filler-spark" aria-hidden="true">✳</span><div><strong>Words to notice</strong><small>Possible fillers in your draft, not a grade.</small></div></div><div id="fillerBreakdown" class="filler-list"></div></div>
+        </section>
+
+        <aside class="panel rehearsal-panel" aria-labelledby="rehearsalTitle">
+          <div class="panel-heading">
+            <div><p class="panel-kicker">02 / THE REHEARSAL</p><h2 id="rehearsalTitle">Set your rhythm</h2></div>
+            <span class="panel-index panel-index-orange">B</span>
+          </div>
+          <p class="panel-intro">Pick a target, then start the timer when you begin speaking.</p>
+
+          <div class="setting-row">
+            <label for="targetSelect">My time on stage</label>
+            <select id="targetSelect"><option value="1">1 minute</option><option value="2">2 minutes</option><option value="3" selected>3 minutes</option><option value="5">5 minutes</option><option value="7">7 minutes</option><option value="10">10 minutes</option><option value="15">15 minutes</option></select>
+          </div>
+          <div class="setting-row pace-setting"><div class="pace-label"><label for="paceRange">Speaking pace</label><strong><span id="paceValue">130</span> <small>wpm</small></strong></div><input id="paceRange" type="range" min="70" max="220" step="10" value="130"><div class="range-ends"><span>Slow &amp; clear</span><span>Quick &amp; bright</span></div></div>
+
+          <div class="timer-face"><span class="timer-overline">YOUR REHEARSAL</span><div id="timerDisplay" class="timer-display" aria-live="off">00:00</div><span class="timer-target">of <strong id="timerTarget">03:00</strong></span><div class="timer-track" id="timerProgress" role="progressbar" aria-label="Rehearsal time against target" aria-valuemin="0" aria-valuemax="180" aria-valuenow="0"><span></span></div><p id="timerStatus" class="timer-status" aria-live="polite">Take one breath. Start when you’re ready.</p></div>
+          <div class="timer-controls"><button id="startButton" class="start-button" type="button"><span class="play-icon" aria-hidden="true">▶</span> Start rehearsal</button><button id="pauseButton" class="timer-secondary" type="button" disabled>Pause</button><button id="resetButton" class="timer-secondary reset-button" type="button" disabled aria-label="Reset rehearsal timer">↺</button></div>
+          <div class="privacy-card"><span class="privacy-lock" aria-hidden="true">◈</span><span><strong>No microphone. No recording.</strong><small>The timer is manual. Your draft stays in this browser.</small></span></div>
+        </aside>
+      </div>
+
+      <footer class="studio-footer"><span><b>cadence</b> · a practice room, not a performance review.</span><span><i></i> Built for the first draft and the fifth rehearsal.</span></footer>
+    </main>
+  </div>
+</body>
+</html>

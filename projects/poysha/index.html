@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17372c">
+  <meta name="description" content="Poysha is a calm, private budget journal for student life in Bangladesh.">
+  <title>Poysha — Student Budget Journal</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-grain" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Poysha home">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span class="brand-copy"><strong>Poysha</strong><small>STUDENT MONEY JOURNAL</small></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="privacy-note"><span class="privacy-dot"></span>Just for your eyes</span>
+        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="pageTitle">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span> A LITTLE MORE CLARITY, EVERY MONTH</p>
+          <h1 id="pageTitle">Make your money<br>feel <em>less blurry.</em></h1>
+          <p class="hero-description">A calm place to plan student spending, one small decision at a time.</p>
+          <div class="hero-footnote"><span class="hero-spark" aria-hidden="true">✳</span> No account. No judgement. Just your numbers.</div>
+        </div>
+        <div class="month-control" aria-label="Choose a month">
+          <span class="month-caption">YOUR MONTH</span>
+          <div class="month-switcher">
+            <button class="month-arrow" id="previousMonth" type="button" aria-label="Previous month">←</button>
+            <strong id="monthLabel" aria-live="polite"></strong>
+            <button class="month-arrow" id="nextMonth" type="button" aria-label="Next month">→</button>
+          </div>
+          <span class="month-subtext">A fresh page, whenever you need one.</span>
+        </div>
+        <span class="hero-orbit orbit-one" aria-hidden="true"></span>
+        <span class="hero-orbit orbit-two" aria-hidden="true"></span>
+      </section>
+
+      <section class="summary-grid" aria-label="Monthly overview">
+        <article class="summary-card cap-card">
+          <div class="summary-label"><span class="summary-icon icon-lime" aria-hidden="true">⌁</span> MONTHLY CAP</div>
+          <div class="summary-value" id="budgetTotal">৳0</div>
+          <button class="inline-action" id="openBudget" type="button">Set your limits <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="summary-card spent-card">
+          <div class="summary-label"><span class="summary-icon icon-coral" aria-hidden="true">↗</span> SPENT SO FAR</div>
+          <div class="summary-value" id="spentTotal">৳0</div>
+          <span class="summary-hint" id="spentHint">Every taka has a story.</span>
+        </article>
+        <article class="summary-card left-card">
+          <div class="summary-label"><span class="summary-icon icon-sky" aria-hidden="true">✳</span> LEFT TO USE</div>
+          <div class="summary-value" id="remainingTotal">৳0</div>
+          <span class="summary-hint" id="remainingHint">Set a cap to see your room.</span>
+        </article>
+      </section>
+
+      <section class="pace-panel" aria-labelledby="paceTitle">
+        <div class="pace-copy">
+          <div class="panel-kicker">A CHECK-IN, NOT A SCORECARD</div>
+          <h2 id="paceTitle">Your month, at a glance</h2>
+          <p id="paceMessage">Set a monthly cap when you’re ready. You can change it any time.</p>
+        </div>
+        <div class="pace-visual" aria-hidden="true">
+          <div class="pace-visual-top"><span>MONTHLY PACE</span><span id="pacePercent">0%</span></div>
+          <div class="pace-track"><span id="paceBar"></span></div>
+          <div class="pace-ends"><span>START</span><span>YOUR CAP</span></div>
+        </div>
+      </section>
+
+      <div class="workspace-grid">
+        <section class="panel category-panel" aria-labelledby="categoryTitle">
+          <div class="panel-heading">
+            <div><p class="panel-kicker">GIVE EACH TAKA A PLACE</p><h2 id="categoryTitle">Your envelopes</h2></div>
+            <button class="text-button" id="openBudgetSecondary" type="button">Edit limits <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="panel-description">Small category limits can make the whole month feel easier.</p>
+          <div class="category-list" id="categoryRows" aria-live="polite"></div>
+          <div class="category-legend"><span><i class="legend-dot dot-forest"></i>Still in your pocket</span><span><i class="legend-dot dot-coral"></i>Spent so far</span></div>
+        </section>
+
+        <section class="panel add-panel" aria-labelledby="addTitle">
+          <div class="panel-heading">
+            <div><p class="panel-kicker">ONE QUICK NOTE</p><h2 id="addTitle">Log a spend</h2></div>
+            <span class="form-mark" aria-hidden="true">＋</span>
+          </div>
+          <p class="panel-description">No tiny purchase is too small to count.</p>
+          <form id="expenseForm" class="expense-form">
+            <label class="field-label" for="expenseTitle">What was it?</label>
+            <input id="expenseTitle" name="title" type="text" maxlength="48" placeholder="Lunch after class" autocomplete="off" required>
+            <div class="form-row">
+              <div class="field-group">
+                <label class="field-label" for="expenseAmount">How much?</label>
+                <div class="amount-input"><span aria-hidden="true">৳</span><input id="expenseAmount" name="amount" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="0" required></div>
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="expenseDate">When?</label>
+                <input id="expenseDate" name="date" type="date" required>
+              </div>
+            </div>
+            <label class="field-label" for="expenseCategory">Which envelope?</label>
+            <select id="expenseCategory" name="category"></select>
+            <button class="submit-button" type="submit">Add to this month <span aria-hidden="true">↗</span></button>
+          </form>
+          <p class="form-privacy"><span class="lock-mark" aria-hidden="true">●</span> Saved only in this browser on this device.</p>
+        </section>
+      </div>
+
+      <section class="panel activity-panel" aria-labelledby="activityTitle">
+        <div class="panel-heading activity-heading">
+          <div><p class="panel-kicker">THE LITTLE THINGS ADD UP</p><h2 id="activityTitle">Recent notes</h2></div>
+          <div class="activity-actions">
+            <label class="visually-hidden" for="categoryFilter">Filter expenses by envelope</label>
+            <select id="categoryFilter" class="filter-select"><option value="all">All envelopes</option></select>
+            <button class="quiet-button" id="exportCsv" type="button" disabled>Export CSV <span aria-hidden="true">↓</span></button>
+            <button class="quiet-button danger-button" id="clearMonth" type="button" disabled>Clear month</button>
+          </div>
+        </div>
+        <div id="expenseList" class="expense-list"></div>
+        <div id="emptyExpenses" class="empty-state">
+          <span class="empty-doodle" aria-hidden="true">✳</span>
+          <strong>Nothing here yet.</strong>
+          <span>Your first note can be a small one.</span>
+        </div>
+      </section>
+
+      <footer class="app-footer">
+        <span><b>Poysha</b> · made for real life, not perfect spreadsheets.</span>
+        <span class="footer-privacy"><span class="privacy-dot"></span> Your entries never leave this device.</span>
+      </footer>
+    </main>
+  </div>
+
+  <dialog class="budget-dialog" id="budgetDialog" aria-labelledby="budgetDialogTitle">
+    <form id="budgetForm" method="dialog">
+      <div class="dialog-heading"><div><p class="panel-kicker">MAKE A PLAN THAT FITS YOU</p><h2 id="budgetDialogTitle">Set your month</h2></div><button class="dialog-close" type="button" id="closeBudget" aria-label="Close limits dialog">×</button></div>
+      <p class="dialog-description">These are guide rails, not rules. Leave a category at zero if you don’t need a limit for it.</p>
+      <label class="field-label" for="monthlyCapInput">Monthly spending cap</label>
+      <div class="amount-input dialog-total"><span aria-hidden="true">৳</span><input id="monthlyCapInput" type="number" min="0" step="1" inputmode="decimal" placeholder="e.g. 8000"></div>
+      <div class="dialog-divider"><span>Optional category limits</span></div>
+      <div class="budget-category-fields" id="budgetCategoryFields"></div>
+      <div class="dialog-actions"><button class="cancel-button" id="cancelBudget" type="button">Cancel</button><button class="submit-button" type="submit">Save my limits <span aria-hidden="true">↗</span></button></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

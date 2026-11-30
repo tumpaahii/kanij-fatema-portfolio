@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f4ff">
+  <meta name="description" content="A student-made campus check-in for sharing study routines and ideas for better campus days.">
+  <title>Campus Pulse — Student Check-In</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page-orb page-orb-one" aria-hidden="true"></div>
+  <div class="page-orb page-orb-two" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="../../#projects" aria-label="Return to portfolio projects">
+        <span class="brand-mark" aria-hidden="true">CP</span>
+        <span>campus<span class="brand-accent">pulse</span></span>
+      </a>
+      <span class="topbar-label"><i aria-hidden="true"></i> STUDENT CHECK-IN · 03 MIN</span>
+      <a class="back-link" href="../../#projects"><span aria-hidden="true">←</span> Portfolio</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="pageTitle">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>01 / LISTEN</span> A SMALL CAMPUS PULSE</p>
+          <h1 id="pageTitle">Make campus<br><em>work better.</em></h1>
+          <p class="hero-description">A short check-in about the way you study, what helps, and one thing that could make campus life easier.</p>
+          <div class="hero-footnote"><span class="hero-spark" aria-hidden="true">✳</span> Thoughtful answers make better days.</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-ring hero-ring-one"></div>
+          <div class="hero-ring hero-ring-two"></div>
+          <div class="pulse-ticket">
+            <div class="ticket-top"><span>FIELD NOTE <b>№ 014</b></span><span class="ticket-dot"></span></div>
+            <p class="ticket-question">What would<br>help you <em>thrive?</em></p>
+            <div class="ticket-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="ticket-bottom"><span>YOUR VOICE COUNTS</span><span>● ● ●</span></div>
+          </div>
+          <span class="hero-stamp">STUDENT<br>POWER</span>
+        </div>
+      </section>
+
+      <section class="survey-layout" aria-label="Campus check-in survey">
+        <aside class="progress-panel" aria-labelledby="progressTitle">
+          <div class="progress-panel-top">
+            <span class="progress-icon" aria-hidden="true">✳</span>
+            <span class="progress-kicker">YOUR CHECK-IN</span>
+          </div>
+          <h2 id="progressTitle">A few quick<br>questions.</h2>
+          <p class="progress-copy">There’s no perfect answer. Share what feels true for you.</p>
+          <div class="progress-meter">
+            <div class="meter-heading"><span>ESSENTIALS</span><strong id="progressCount">0 / 5</strong></div>
+            <div class="meter-track" id="progressTrack" role="progressbar" aria-label="Required fields completed" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><span id="progressFill"></span></div>
+            <p id="progressMessage" aria-live="polite">Start anywhere in the form.</p>
+          </div>
+          <ol class="step-list" aria-label="Survey sections">
+            <li><span>01</span> About you</li>
+            <li><span>02</span> Your routine</li>
+            <li><span>03</span> Your ideas</li>
+          </ol>
+          <div class="privacy-note">
+            <span class="privacy-symbol" aria-hidden="true">◈</span>
+            <p><strong>Just a demo</strong><br>Your answers stay on this screen. Nothing is sent or saved.</p>
+          </div>
+        </aside>
+
+        <section class="form-card" aria-labelledby="formTitle">
+          <div class="form-card-heading">
+            <div>
+              <p class="form-overline">CAMPUS PULSE / QUICK SURVEY</p>
+              <h2 id="formTitle">Tell us your story.</h2>
+            </div>
+            <span class="time-pill">03 MIN <span aria-hidden="true">↗</span></span>
+          </div>
+
+          <form id="campusSurvey">
+            <fieldset class="form-section">
+              <legend><span class="section-number">01</span> First, a little about you</legend>
+              <div class="field-grid">
+                <div class="field">
+                  <label for="studentName">Name</label>
+                  <input id="studentName" name="studentName" type="text" placeholder="What should we call you?" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="studentEmail">Email</label>
+                  <input id="studentEmail" name="studentEmail" type="email" placeholder="you@example.com" autocomplete="email" required>
+                </div>
+                <div class="field field-wide">
+                  <label for="weeklyHours">About how many hours do you study in a typical week? <span class="optional">0–80</span></label>
+                  <input id="weeklyHours" name="weeklyHours" type="number" min="0" max="80" step="1" placeholder="e.g. 12" required>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-section">
+              <legend><span class="section-number">02</span> Find your rhythm</legend>
+              <div class="field">
+                <label for="studySpot">Where do you get your best focus?</label>
+                <select id="studySpot" name="studySpot" required>
+                  <option value="" disabled selected>Choose a place</option>
+                  <option value="library">Campus library</option>
+                  <option value="home">At home</option>
+                  <option value="shared-space">A shared campus space</option>
+                  <option value="it-depends">It changes day to day</option>
+                </select>
+              </div>
+              <fieldset class="choice-group">
+                <legend>How has your study routine felt lately?</legend>
+                <div class="choice-grid">
+                  <label class="choice-card"><input type="radio" name="routine" value="steady" required><span class="choice-mark"></span><span><strong>Steady</strong><small>I have a rhythm.</small></span></label>
+                  <label class="choice-card"><input type="radio" name="routine" value="stretched"><span class="choice-mark"></span><span><strong>Stretched</strong><small>A lot is on my plate.</small></span></label>
+                  <label class="choice-card"><input type="radio" name="routine" value="finding-it"><span class="choice-mark"></span><span><strong>Finding it</strong><small>Still figuring it out.</small></span></label>
+                </div>
+              </fieldset>
+              <fieldset class="choice-group">
+                <legend>What helps you feel focused? <span class="optional">Choose any</span></legend>
+                <div class="check-grid">
+                  <label class="check-option"><input type="checkbox" name="support" value="quiet-space"><span class="custom-check"></span> A quiet place</label>
+                  <label class="check-option"><input type="checkbox" name="support" value="study-friends"><span class="custom-check"></span> Study friends</label>
+                  <label class="check-option"><input type="checkbox" name="support" value="clear-plan"><span class="custom-check"></span> A clear plan</label>
+                  <label class="check-option"><input type="checkbox" name="support" value="short-breaks"><span class="custom-check"></span> Short breaks</label>
+                </div>
+              </fieldset>
+            </fieldset>
+
+            <fieldset class="form-section last-section">
+              <legend><span class="section-number">03</span> One idea for a better day</legend>
+              <div class="field">
+                <label for="campusIdea">What small change would make studying easier for you?</label>
+                <textarea id="campusIdea" name="campusIdea" rows="4" maxlength="500" placeholder="A better study spot, clearer schedules, more quiet corners..."></textarea>
+                <span class="field-hint">Optional · up to 500 characters</span>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button class="submit-button" type="submit">Share my check-in <span aria-hidden="true">↗</span></button>
+              <button class="reset-button" type="reset">Clear answers</button>
+            </div>
+          </form>
+
+          <section class="success-panel" id="successPanel" aria-labelledby="successTitle" tabindex="-1" hidden>
+            <span class="success-burst" aria-hidden="true">✳</span>
+            <p class="form-overline">RESPONSE RECEIVED / THANK YOU</p>
+            <h2 id="successTitle">Thanks for checking in, <span id="thanksName">friend</span>.</h2>
+            <p id="successSummary" class="success-summary"></p>
+            <p class="success-privacy">This demo doesn’t send or store your response. It stays in this browser tab.</p>
+            <button class="submit-button" id="anotherResponse" type="button">Send another check-in <span aria-hidden="true">↗</span></button>
+          </section>
+        </section>
+      </section>
+
+      <footer class="app-footer">
+        <span><b>campus pulse</b> · a student-made practice project</span>
+        <a href="../../#projects">Back to all projects <span aria-hidden="true">↑</span></a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

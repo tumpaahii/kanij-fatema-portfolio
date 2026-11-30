@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf4f0">
+  <meta name="description" content="Estimate a Metropolitan University CGPA from course credits and grades.">
+  <title>MU CGPA Calculator — Pointwise</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-theme="light">
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Pointwise home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 19.25V5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v13.75a1.75 1.75 0 0 1-1.75 1.75H6a2 2 0 0 1-2-2Z"/><path d="M8 8h8M8 12h3m2.5 4 1.5 1.5 3-3"/></svg>
+        </span>
+        <span>point<span class="brand-accent">wise</span></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="privacy-note"><span class="privacy-dot"></span> Nothing is saved</span>
+        <button class="icon-button theme-button" id="themeToggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+        <a class="back-link" href="../../#projects"><span aria-hidden="true">←</span> Portfolio</a>
+      </div>
+    </header>
+
+    <main id="top" class="app-main">
+      <section class="welcome" aria-labelledby="pageTitle">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> METROPOLITAN UNIVERSITY · 4.00 SCALE</p>
+          <h1 id="pageTitle">Make the numbers <span>make sense.</span></h1>
+          <p class="welcome-description">Estimate your CGPA from course credits and grades. Add the courses you want to include, and Pointwise will do the weighted calculation.</p>
+        </div>
+        <div class="formula-card" aria-label="CGPA formula">
+          <span class="formula-label">THE WEIGHTED FORMULA</span>
+          <strong>Grade points × credits</strong>
+          <span class="formula-divider"></span>
+          <strong>÷ GPA-counted credits</strong>
+        </div>
+      </section>
+
+      <div class="calculator-layout">
+        <section class="courses-panel" aria-labelledby="coursesTitle">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow panel-eyebrow">COURSE INPUTS</p>
+              <h2 id="coursesTitle">Your courses</h2>
+              <p class="panel-description">Enter each course’s credits and final grade. Course names are optional.</p>
+            </div>
+            <button class="add-course-button add-course-top" type="button" data-add-course><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Add course</span></button>
+          </div>
+
+          <div class="course-list" id="courseList"></div>
+          <div class="empty-state" id="emptyState">
+            <span class="empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H20v16H6.5A1.5 1.5 0 0 0 5 20.5Z"/><path d="M5 5v15.5A1.5 1.5 0 0 1 6.5 19H20M9 7h7M9 10h7"/></svg></span>
+            <h3>Start with a course</h3>
+            <p>Add a course to see how credits and grades combine into an estimated CGPA.</p>
+          </div>
+
+          <div class="course-list-footer">
+            <button class="add-course-button add-course-secondary" type="button" data-add-course><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Add another course</button>
+            <span class="privacy-inline"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg> Your entries stay on this page</span>
+          </div>
+
+          <details class="grade-scale">
+            <summary><span>View MU grade scale</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div class="scale-content">
+              <p>Grade points per credit shown in the current <a href="https://metrouni.edu.bd/sites/policies-regulations/examination" target="_blank" rel="noopener noreferrer">MU examination policy</a>.</p>
+              <div class="scale-grid" aria-label="Metropolitan University grade point scale">
+                <span>A+</span><strong>4.00</strong><span>A</span><strong>3.75</strong>
+                <span>A−</span><strong>3.50</strong><span>B+</span><strong>3.25</strong>
+                <span>B</span><strong>3.00</strong><span>B−</span><strong>2.75</strong>
+                <span>C+</span><strong>2.50</strong><span>C</span><strong>2.25</strong>
+                <span>D</span><strong>2.00</strong><span>F / AB</span><strong>0.00</strong>
+              </div>
+              <p class="scale-note">I (Incomplete), W (Withdrawal), and S (Supplementary) are excluded from the GPA calculation in the published scale. This tool is an estimate; check your official transcript for retake and other academic rules.</p>
+            </div>
+          </details>
+        </section>
+
+        <aside class="result-panel" aria-labelledby="resultTitle">
+          <div class="result-topline"><span class="result-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 19.25V5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v13.75a1.75 1.75 0 0 1-1.75 1.75H6a2 2 0 0 1-2-2Z"/><path d="M8 8h8M8 12h5M8 16h3"/></svg></span><span class="result-kicker">YOUR ESTIMATE</span></div>
+          <p class="result-label" id="resultTitle">Estimated CGPA</p>
+          <div class="result-number-line"><strong id="resultValue">—</strong><span>/ 4.00</span></div>
+          <div class="result-meter" id="resultMeter" role="meter" aria-label="Estimated CGPA on a 4.00 scale" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"><span id="resultFill"></span></div>
+          <p class="result-message" id="resultMessage" aria-live="polite">Add course details to calculate an estimate.</p>
+
+          <div class="result-stats">
+            <div><span>GPA credits</span><strong id="gpaCredits">0.00</strong></div>
+            <div><span>Courses counted</span><strong id="countedCourses">0</strong></div>
+            <div><span>I / W / S excluded</span><strong id="excludedCourses">0</strong></div>
+          </div>
+
+          <div class="calculation-note">
+            <span class="note-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></span>
+            <p>Formula: sum of <strong>grade points × credits</strong>, divided by total credits counted in the GPA.</p>
+          </div>
+          <p class="estimate-disclaimer">For planning only. Your official CGPA may differ if course retake or transcript rules apply.</p>
+        </aside>
+      </div>
+
+      <footer class="app-footer">
+        <span><span class="footer-sparkle" aria-hidden="true">✦</span> Clear inputs. Clearer next steps.</span>
+        <span>No course grades are stored or sent anywhere.</span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
